@@ -1,0 +1,27 @@
+<Solution>
+  <Folder Name="/Applications/">
+    <Project Path="Applications/RobocopyConfigManager/RobocopyConfigManager.csproj" />
+    <Project Path="Applications/TestApp.Cli.Database/TestApp.Cli.Database.csproj" />
+    <Project Path="Applications/TestApp.Cli/TestApp.Cli.csproj" />
+    <Project Path="Applications/TextNotesSearch/TextNotesSearch.csproj" />
+  </Folder>
+  <Folder Name="/NetCoreUtils.Database/">
+    <Project Path="NetCoreUtils.Database/NetCoreUtils.Database.InfluxDb/NetCoreUtils.Database.InfluxDb.csproj" />
+    <Project Path="NetCoreUtils.Database/NetCoreUtils.Database.MongoDb/NetCoreUtils.Database.MongoDb.csproj" />
+    <Project Path="NetCoreUtils.Database/NetCoreUtils.Database/NetCoreUtils.Database.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="pack-all.bat" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/Unit Tests/">
+    <Project Path="McnLib.xUnit/McnLib.xUnit.csproj" />
+    <Project Path="NetCoreUtils.Database.XunitTest/NetCoreUtils.Database.XunitTest.csproj" />
+    <Project Path="NetCoreUtils.MsTest/NetCoreUtils.MsTest.csproj" />
+    <Project Path="NetCoreUtils.XunitTest/NetCoreUtils.XunitTest.csproj" />
+    <Project Path="TestApp.Cli.XunitTest/TestApp.Cli.XunitTest.csproj" />
+  </Folder>
+  <Project Path="McnLib/McnLib.csproj" />
+  <Project Path="NetCoreUtils.Logging/NetCoreUtils.Logging.csproj" />
+  <Project Path="NetCoreUtils/NetCoreUtils.csproj" />
+</Solution>
