@@ -1,11 +1,47 @@
 # Release Notes
 
-## v3.0 (breaking changes)
+**Note**: This file is also used in the github actions workflow to generate
+**release notes for each release.
 
-- Remove RepositoryWrite, RepositoryRead, add RepositoryReadonly,
-  RepositoryReadable, update Repository to inherit from RepositoryReadable
+Github actions workflow will extract the release notes according to the version
+titles with the prefix of "## v{version_number}", where {version_number} must
+match the version number in the csproj file's <Version> element.
+
+Header format examples:
+
+The following header is correct:
+- `## v1.2.3`
+- `## v1.2.3 - working`
+- `## v1.2.3 (working)`
+- `## v1.2.3 some description`.
+
+The following header is incorrect:
+- `##v1.2.3` (missing space between ## and v1.2.3)
+- `  ## v1.2.3` (spaces before ##).
+- `### v1.2.3` (three hashes)
+
+## v3.0.5
+
+(only for github action release testing)
+
+- Update GitHubt Actions workflow to publish to nuget.org
+- v3.0.4: released
+- v3.0.3: failed to relase
+- v3.0.2: manually deleted from github release and package pages
+
+## v3.0.1
+
+(only for github action release testing)
+
+## v3.0.0 (breaking changes)
+
+- (Breaking Change) Remove RepositoryWrite, RepositoryRead 
+- Add RepositoryReadonly, RepositoryReadable
+- Update Repository to inherit from RepositoryReadable
+- Remove IUnitOfWork dependency from RepositoryReadable and RepositoryReadonly
 - Update multi-tenant support
-- Upgrade to .net7
+- Upgrade target framework to .net10
+- Update all dependency packages to latest version (v10.x)
 
 ## v2.1
 
